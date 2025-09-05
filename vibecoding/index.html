@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f7fa;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    header {
+      background: #1e3a8a;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.75rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #fff;
+      text-decoration: none;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 0.75rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      padding: 6rem 2rem;
+      text-align: center;
+      background: #e0e7ff;
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    .hero h1 {
+      margin-bottom: 1.5rem;
+      font-size: 2.5rem;
+      color: #1e3a8a;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #fff;
+      background: #1e3a8a;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease;
+      margin: 1rem 0;
+    }
+    .btn:hover {
+      background: #3749bb;
+    }
+    table {
+      border-collapse: collapse;
+      width: 80%;
+      max-width: 600px;
+      margin: 2rem auto 0;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 1rem;
+      text-align: center;
+    }
+    th {
+      background: #1e3a8a;
+      color: #fff;
+    }
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+    footer {
+      background: #1e3a8a;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* DARK MODE STYLES */
+    body.dark-mode {
+      background: #1a1a1a;
+      color: #eaeaea;
+    }
+    body.dark-mode .hero {
+      background: #2a2a2a;
+    }
+    body.dark-mode table {
+      background: #333;
+      color: #eaeaea;
+    }
+    body.dark-mode th {
+      background: #444;
+    }
+    body.dark-mode tr:nth-child(even) {
+      background: #2a2a2a;
+    }
+    body.dark-mode .btn {
+      background: #444;
+    }
+    body.dark-mode .btn:hover {
+      background: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">MY SITE</a>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h1>Welcome to My Website</h1>
+    <a href="mailto:you@example.com" class="btn">Get in Touch</a>
+    <button class="btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+    <table>
+      <tr>
+        <th>Things We Sell</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Cool T-Shirt</td>
+        <td>$20</td>
+      </tr>
+      <tr>
+        <td>Stylish Hat</td>
+        <td>$15</td>
+      </tr>
+      <tr>
+        <td>Coffee Mug</td>
+        <td>$10</td>
+      </tr>
+      <tr>
+        <td>Notebook</td>
+        <td>$8</td>
+      </tr>
+      <tr>
+        <td>Backpack</td>
+        <td>$35</td>
+      </tr>
+    </table>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
